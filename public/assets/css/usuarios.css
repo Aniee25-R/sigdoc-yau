@@ -1,0 +1,223 @@
+/* ═══════════════════════════════════════════════
+   SIGDOC-YAU — Módulo Usuarios
+   ═══════════════════════════════════════════════ */
+
+/* ── Avatar iniciales ── */
+.usu-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* ── Celda acciones ── */
+#tablaUsuarios td:last-child { white-space: nowrap; }
+
+/* ════════════════════════════════════════════════
+   TOAST — oculto por defecto con display:none
+   para NO bloquear clics en la tabla
+   ════════════════════════════════════════════════ */
+#usu-toast-wrap {
+    display: none;          /* oculto → no bloquea NADA */
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.45);
+}
+#usu-toast-wrap.visible {
+    display: flex;          /* visible → muestra el overlay */
+}
+
+#usu-toast {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.22);
+    padding: 2rem 2.25rem;
+    max-width: 420px;
+    width: 92vw;
+    text-align: center;
+}
+
+.usu-toast-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.6rem;
+}
+.usu-toast-icon.success { background: #dcfce7; color: #16a34a; }
+.usu-toast-icon.error   { background: #fee2e2; color: #ef4444; }
+.usu-toast-icon.warning { background: #fef3c7; color: #d97706; }
+.usu-toast-icon.info    { background: #dbeafe; color: #2563eb; }
+
+#usu-toast h5 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 0.4rem;
+}
+#usu-toast p {
+    font-size: 0.88rem;
+    color: #64748b;
+    margin-bottom: 1.25rem;
+    line-height: 1.5;
+}
+
+#usu-toast-bar-wrap {
+    height: 4px;
+    background: #e2e8f0;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 1.25rem;
+}
+#usu-toast-bar {
+    height: 100%;
+    border-radius: 2px;
+    background: #4f46e5;
+    width: 100%;
+    transition: width linear;
+}
+
+#usu-toast-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 2rem;
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    color: #fff;
+    font-family: inherit;
+}
+#usu-toast-btn:hover { opacity: 0.88; }
+
+/* ════════════════════════════════════════════════
+   CONFIRM — oculto por defecto con display:none
+   ════════════════════════════════════════════════ */
+#usu-confirm-wrap {
+    display: none;          /* oculto → no bloquea NADA */
+    position: fixed;
+    inset: 0;
+    z-index: 999998;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.45);
+}
+#usu-confirm-wrap.visible {
+    display: flex;          /* visible → muestra el overlay */
+}
+
+#usu-confirm-box {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.22);
+    padding: 2rem 2.25rem;
+    max-width: 400px;
+    width: 92vw;
+    text-align: center;
+}
+
+.usu-confirm-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    font-size: 1.6rem;
+    background: #fef3c7;
+    color: #d97706;
+}
+
+#usu-confirm-box h5 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 0.5rem;
+}
+#usu-confirm-box p {
+    font-size: 0.87rem;
+    color: #64748b;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+.usu-confirm-btns {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+.usu-confirm-btns button {
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+.usu-confirm-btns button:hover { opacity: 0.85; }
+#usu-confirm-cancel { background: #e2e8f0; color: #475569; }
+#usu-confirm-ok     { background: #ef4444; color: #fff; }
+
+/* ════════════════════════════════════════════════
+   TABS ACTIVOS / INACTIVOS
+   ════════════════════════════════════════════════ */
+.usu-tabs {
+    display: flex;
+    gap: 0.25rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-bottom: 2px solid #e2e8f0;
+}
+.usu-tab {
+    background: none;
+    border: none;
+    padding: 0.6rem 1.25rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #94a3b8;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: color 0.15s, border-color 0.15s;
+    font-family: inherit;
+}
+.usu-tab:hover { color: #475569; }
+.usu-tab.active {
+    color: #4f46e5;
+    border-bottom-color: #4f46e5;
+}
+
+/* ── Pills de conteo ── */
+.usu-stat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.85rem;
+    border-radius: 100px;
+}
+.usu-stat-pill.active-pill   { background: #dcfce7; color: #16a34a; }
+.usu-stat-pill.inactive-pill { background: #fee2e2; color: #ef4444; }
+
+/* ── Fila inactiva ── */
+.usu-row-inactivo td { background: #fafafa; }
+.usu-avatar-inactivo {
+    background: linear-gradient(135deg, #94a3b8, #cbd5e1) !important;
+}

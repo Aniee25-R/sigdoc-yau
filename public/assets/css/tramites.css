@@ -1,0 +1,241 @@
+/* ==============================================
+   SIGDOC-YAU — Tramites Module Styles
+   ============================================== */
+
+/* ─── Show Modal ─── */
+.tramite-show .info-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--gray-400);
+    display: block;
+    margin-bottom: 0.1rem;
+}
+.tramite-show .info-value {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--gray-800);
+    word-break: break-word;
+}
+.tramite-show .info-value.muted {
+    font-weight: 400;
+    color: var(--gray-400);
+}
+.tramite-show .table-info td:first-child {
+    width: 120px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: var(--gray-400);
+    vertical-align: top;
+    padding: 0.35rem 0.5rem 0.35rem 0;
+}
+.tramite-show .table-info td:last-child {
+    padding: 0.35rem 0;
+    font-size: 0.88rem;
+    color: var(--gray-800);
+}
+.tramite-show .table-info tr:last-child td {
+    padding-bottom: 0;
+}
+.tramite-show .table-info tr:first-child td {
+    padding-top: 0;
+}
+
+/* ─── Timeline scroll ─── */
+.timeline-scroll {
+    max-height: 280px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+.timeline-scroll::-webkit-scrollbar { width: 4px; }
+.timeline-scroll::-webkit-scrollbar-track { background: transparent; }
+.timeline-scroll::-webkit-scrollbar-thumb { background: var(--gray-300); border-radius: 2px; }
+
+/* ─── Flow del trámite ─── */
+.flow-step {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.flow-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+.flow-circle.done { background: var(--success); color: #fff; }
+.flow-circle.active { background: var(--primary); color: #fff; box-shadow: 0 0 0 3px rgba(79,70,229,0.18); }
+.flow-circle.pending { background: var(--gray-200); color: var(--gray-500); }
+.flow-label {
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+.flow-label.done { color: var(--success); font-weight: 600; }
+.flow-label.active { color: var(--primary); font-weight: 700; }
+.flow-label.pending { color: var(--gray-400); font-weight: 500; }
+.flow-arrow {
+    font-size: 0.55rem;
+    color: var(--gray-300);
+    margin: 0 4px;
+}
+
+/* ─── ML mini cards ─── */
+.ml-card {
+    padding: 0.6rem;
+    border-radius: var(--radius-sm);
+    text-align: center;
+}
+.ml-card .ml-label {
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--gray-400);
+    margin-bottom: 2px;
+}
+.ml-card .ml-value {
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+.ml-card .ml-value small {
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+/* ─── Action rows ─── */
+.action-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.action-row:hover {
+    border-color: var(--gray-300);
+    box-shadow: var(--shadow-sm);
+}
+.action-row .action-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 0.8rem;
+}
+.action-row .action-icon.blue { background: #eef2ff; color: var(--primary); }
+.action-row .action-icon.sky  { background: #e0f2fe; color: #0284c7; }
+.action-row .action-icon.amber{ background: #fef3c7; color: #d97706; }
+.action-row .action-icon.green{ background: #f0fdf4; color: #16a34a; }
+
+/* ─── Document item ─── */
+.doc-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    transition: background 0.15s;
+}
+.doc-item:hover { background: var(--gray-50); }
+.doc-item .doc-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef2ff;
+    color: var(--primary);
+    flex-shrink: 0;
+    font-size: 0.8rem;
+}
+.doc-item .doc-name {
+    font-size: 0.82rem;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.doc-item .doc-meta {
+    font-size: 0.68rem;
+    color: var(--gray-400);
+}
+
+/* ─── Citizen avatar ─── */
+.citizen-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: #fff;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+/* ─── Tabs profesionales ─── */
+.tramite-show .nav-tabs .nav-link {
+    border: none;
+    color: var(--gray-400);
+    font-weight: 600;
+    font-size: 0.78rem;
+    padding: 0.6rem 1rem;
+    margin-bottom: 0;
+    border-radius: 0;
+    position: relative;
+    transition: color 0.2s;
+}
+.tramite-show .nav-tabs .nav-link:hover {
+    color: var(--gray-600);
+    border: none;
+}
+.tramite-show .nav-tabs .nav-link.active {
+    color: var(--primary);
+    background: transparent;
+    border: none;
+}
+.tramite-show .nav-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 1rem;
+    right: 1rem;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 1px 1px 0 0;
+}
+.tramite-show .nav-tabs .nav-link i {
+    font-size: 0.85rem;
+}
+.tramite-show .tab-content {
+    min-height: 200px;
+}
+
+/* ─── Retraso bar ─── */
+.retraso-bar {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--gray-200);
+    overflow: hidden;
+}
+.retraso-bar .fill {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.6s ease;
+}

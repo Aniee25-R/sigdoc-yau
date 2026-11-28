@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="8" y1="6" x2="120" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3730a3"/>
+      <stop offset="52%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="28" y1="24" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="82" y1="18" x2="112" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo redondeado moderno -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+
+  <!-- Escudo institucional sutil -->
+  <path d="M64 20L98 31V62C98 84 83.2 100.8 64 108C44.8 100.8 30 84 30 62V31L64 20Z"
+        fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+
+  <!-- Frontón municipal estilizado -->
+  <path d="M64 34L88 47H40L64 34Z" fill="url(#accentGrad)"/>
+  <rect x="38" y="49" width="52" height="4.5" rx="2.25" fill="url(#accentGrad)"/>
+
+  <!-- 3 columnas institucionales + líneas de circuito IA -->
+  <rect x="44" y="57" width="7.5" height="24" rx="2.5" fill="url(#accentGrad)"/>
+  <rect x="60.25" y="57" width="7.5" height="24" rx="2.5" fill="url(#accentGrad)"/>
+  <rect x="76.5" y="57" width="7.5" height="24" rx="2.5" fill="url(#accentGrad)"/>
+
+  <!-- Base escalonada del palacio municipal -->
+  <rect x="36" y="84" width="56" height="5" rx="2.5" fill="url(#accentGrad)"/>
+  <rect x="42" y="91.5" width="44" height="4" rx="2" fill="rgba(255,255,255,0.72)"/>
+
+  <!-- Nodos neuronales / IA conectados en el frontón -->
+  <circle cx="64" cy="41.5" r="3" fill="#4f46e5"/>
+  <circle cx="96" cy="30" r="11" fill="#1e1b4b" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <path d="M96 22.5L97.9 28.1L103.5 30L97.9 31.9L96 37.5L94.1 31.9L88.5 30L94.1 28.1L96 22.5Z" fill="url(#sparkGrad)"/>
+</svg>

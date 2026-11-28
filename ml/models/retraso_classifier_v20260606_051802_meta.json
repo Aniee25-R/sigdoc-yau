@@ -1,0 +1,9 @@
+{
+  "nombre": "retraso_classifier",
+  "version": "20260606_051802",
+  "tipo": "detector",
+  "metrica_f1": 0.4192,
+  "metrica_accuracy": 0.6605,
+  "metrica_auc_roc": 0.7549,
+  "fecha_entreno": "2026-06-06T05:18:02.731093"
+}

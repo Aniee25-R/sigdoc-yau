@@ -1,0 +1,8 @@
+{
+  "nombre": "tiempo_regressor",
+  "version": "20260606_051831",
+  "tipo": "regresor",
+  "metrica_mae": 3.8991,
+  "metrica_r2": 0.8522,
+  "fecha_entreno": "2026-06-06T05:18:31.925262"
+}

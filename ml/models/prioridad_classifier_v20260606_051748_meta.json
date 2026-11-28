@@ -1,0 +1,8 @@
+{
+  "nombre": "prioridad_classifier",
+  "version": "20260606_051748",
+  "tipo": "clasificador",
+  "metrica_accuracy": 0.8295,
+  "metrica_f1": 0.8479,
+  "fecha_entreno": "2026-06-06T05:17:48.978419"
+}

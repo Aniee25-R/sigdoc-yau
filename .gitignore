@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Logs y caché
+storage/logs/*.log
+storage/cache/*
+!storage/logs/.gitkeep
+!storage/cache/.gitkeep
+
+# Archivos de entorno e IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Uploads temporales de pruebas
+public/uploads/curriculos/*
+public/uploads/perfiles/*
